@@ -1,0 +1,12 @@
+# Signing keys — never upload
+*.keystore
+*.jks
+
+# Build outputs
+build/
+*.apk
+*.apks
+*.idsig
+
+# OS / editor
+.DS_Store
